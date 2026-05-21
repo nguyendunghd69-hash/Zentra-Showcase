@@ -334,14 +334,7 @@ Each state is dynamically computed from your real trading data — including tra
 
 ---
 
-## 👥 Team & Credits
 
-| Role | Name |
-|------|------|
-| **Client** | Hamail Paracha |
-| **Project Manager** | Viet Anh |
-| **Backend Developer** | Dũng |
-| **MT5 Engine Developer** | Hoà |
 
 ---
 
